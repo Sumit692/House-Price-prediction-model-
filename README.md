@@ -327,19 +327,8 @@ http://localhost:5000
 
 Add screenshots here.
 
-Example:
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8fc86b79-5a29-4f8f-bb32-cdc76bc8c013" />
 
-```
-Landing Page
-
-Dashboard
-
-Prediction Result
-
-Voice Assistant
-
-Market Trends
-```
 
 ---
 
