@@ -17,6 +17,8 @@ CORS(app)
 # Load model artifacts when the app starts (works with Gunicorn on Render)
 util.load_saved_artifacts()
 
+print("Locations:", util.get_location_names())
+print("Model Info:", util.get_model_info())
 
 @app.route('/')
 def home():
