@@ -327,8 +327,11 @@ http://localhost:5000
 
 Add screenshots here.
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8fc86b79-5a29-4f8f-bb32-cdc76bc8c013" />
+<img width="1366" height="697" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/44327746-9950-4c0c-a2c9-840af56a6ccf" />
 
+<img width="1366" height="690" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/07563ceb-268e-49bf-8652-96189680911e" />
+
+<img width="1366" height="688" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/a5965cb5-773c-4809-9e11-6d5fd35e6ad9" />
 
 ---
 
