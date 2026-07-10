@@ -14,6 +14,9 @@ app = Flask(__name__, template_folder=template_dir,
             static_folder=template_dir, static_url_path='')
 CORS(app)
 
+# Load model artifacts when the app starts (works with Gunicorn on Render)
+util.load_saved_artifacts()
+
 
 @app.route('/')
 def home():
@@ -185,6 +188,5 @@ def predict_home_price():
 
 if __name__ == "__main__":
     print('Starting Ultra-Premium House Price Prediction Server...')
-    util.load_saved_artifacts()
     print('Server up and running at http://localhost:5000')
     app.run(host='0.0.0.0', port=5000, debug=False)
