@@ -356,17 +356,6 @@ This project demonstrates practical implementation of:
 
 AI Developer | Software Engineer | Machine Learning Enthusiast
 
-GitHub
-
-https://github.com/Sumit692
-
-LinkedIn
-
-(Add your LinkedIn URL)
-
-Email
-
-sumitkumarsingh7502@gmail.com
 
 ---
 
