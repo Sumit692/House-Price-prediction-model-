@@ -1,3 +1,4 @@
+const API_BASE = "https://house-price-prediction-model-1-ybt0.onrender.com";
 let map;
 let marker;
 let trendChart;
@@ -64,7 +65,7 @@ function stopRecording() {
 
 function processVoiceQuery(query) {
     document.getElementById("voiceStatus").innerText = "Processing AI... '" + query + "'";
-    $.post("/api/nlp_parse", { query: query }, function(data) {
+   $.post(API_BASE + "/api/nlp_parse", { query: query }, function(data) {
         document.getElementById("voiceStatus").innerText = "Magic Applied! ✨";
         if(data.bhk) $(`#bhk-${Math.min(data.bhk, 4)}`).prop('checked', true);
         if(data.sqft) $('#uiSqft').val(data.sqft);
@@ -146,7 +147,7 @@ function updatePropertyImage() {
 }
 
 function loadMarketTrends(location) {
-    $.get("/api/market_trends?location=" + location, function(data) {
+    $.get(API_BASE + "/api/market_trends?location=" + encodeURIComponent(location), function(data) {
         if(!data) return;
         const ctx = document.getElementById('trendChart').getContext('2d');
         if(trendChart) trendChart.destroy();
@@ -203,7 +204,7 @@ function onClickedEstimatePrice() {
     const originalBtnHtml = btn.innerHTML;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing AI...';
 
-    $.post("/api/predict", {
+   $.post(API_BASE + "/api/predict", {
         total_sqft: document.getElementById("uiSqft").value,
         bhk: getRadioValue("uiBHK"),
         bath: getRadioValue("uiBathrooms"),
@@ -237,7 +238,7 @@ window.onload = function() {
     initMap();
     updatePropertyImage();
     
-    $.get("/api/locations", function(data) {
+   $.get(API_BASE + "/api/locations", function(data) {
         if(data && data.locations) {
             const uiLocations = document.getElementById("uiLocations");
             $('#uiLocations').empty();
