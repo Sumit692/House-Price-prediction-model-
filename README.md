@@ -364,5 +364,3 @@ AI Developer | Software Engineer | Machine Learning Enthusiast
 Give this repository a ⭐ on GitHub!
 
 ```
-
-That upgraded version would look like the README of a top open-source GitHub project and stand out to recruiters.
